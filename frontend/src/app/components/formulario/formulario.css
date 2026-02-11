@@ -1,91 +1,87 @@
-/* Layout Principal */
-.main-layout {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  background: linear-gradient(135deg, #4e54c8 0%, #8f94fb 100%);
-}
+/* =======================================================
+   ESTILOS DEL FORMULARIO (MODO OSCURO)
+   ======================================================= */
 
-/* Header Estilizado */
+/* HEADER DE LA PÁGINA */
 .app-header {
-  padding: 2rem 0;
-  color: white;
+    /* Estilos movidos a app.css para consistencia global */
 }
 
 .header-title {
-  font-weight: 800;
-  letter-spacing: -1px;
-  font-size: 2.2rem;
+    /* Estilos movidos a app.css */
 }
 
-/* Contenedor de Contenido */
-.content-container {
-  flex: 1; /* Esto empuja el footer hacia abajo */
-  padding-bottom: 3rem;
+.header-subtitle {
+    /* Estilos movidos a app.css */
 }
 
-/* Tarjeta Estilo Apple/Moderno */
+/* TARJETA DEL FORMULARIO */
 .custom-card {
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(10px);
-  border-radius: 24px; /* Bordes bien redondeados */
-  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    /* Hereda los estilos de app.css */
+    padding: 2rem;
 }
 
-/* Inputs Refinados */
+/* ETIQUETAS Y ENTRADAS DEL FORMULARIO */
 .custom-label {
-  font-weight: 600;
-  font-size: 0.85rem;
-  color: #4a5568;
-  margin-bottom: 0.6rem;
-  display: block;
+    /* Hereda los estilos de app.css */
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
-.custom-input, .custom-input-group .form-control {
-  border: 1.5px solid #e2e8f0;
-  padding: 0.8rem 1rem;
-  border-radius: 12px !important;
-  transition: all 0.2s;
+.custom-input, .custom-select {
+    /* Hereda los estilos de app.css */
 }
 
-.custom-input:focus {
-  border-color: #4e54c8;
-  box-shadow: 0 0 0 4px rgba(78, 84, 200, 0.1);
+.custom-input:focus, .custom-select:focus {
+    /* Hereda los estilos de app.css */
 }
 
-/* Botón con Degradado */
+.input-wrapper {
+    /* Hereda los estilos de app.css */
+}
+
+.icon-input {
+    /* Hereda los estilos de app.css */
+}
+
+/* BOTÓN PRINCIPAL */
 .btn-primary-gradient {
-  background: linear-gradient(to right, #4e54c8, #764ba2);
-  border: none;
-  color: white;
-  font-weight: 600;
-  transition: transform 0.2s;
+    /* Hereda los estilos de app.css */
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
 }
 
-.btn-primary-gradient:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 15px rgba(78, 84, 200, 0.3);
-}
-
-/* Vista Previa */
+/* VISTA PREVIA */
 .preview-box {
-  background: #f8fafc;
-  border-radius: 16px;
-  padding: 1.5rem;
-  border: 1px dashed #cbd5e1;
+    /* Hereda los estilos de app.css */
+    text-align: center;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-/* Footer */
-.app-footer {
-  background: rgba(0, 0, 0, 0.1);
-  color: rgba(255, 255, 255, 0.7);
-  padding: 1rem 0;
-  text-align: center;
-  font-size: 0.85rem;
+.preview-box p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
 }
 
-/* Badges y utilidades */
-.bg-soft-primary {
-  background-color: #e0e7ff;
-  color: #4338ca;
+.preview-box h4 {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.badge.bg-soft-primary {
+    background-color: rgba(22, 160, 133, 0.1) !important;
+    color: var(--primary-accent);
+    border: 1px solid rgba(22, 160, 133, 0.3);
+    font-size: 0.9rem;
+}
+
+/* SECCIÓN DE AYUDA */
+.help-section {
+    /* Hereda estilos de app.css */
 }

@@ -1,141 +1,154 @@
-/* Contenedor Principal - Header Profesional */
+/* =======================================================
+   NUEVO NAVBAR PROFESIONAL (MODO OSCURO)
+   ======================================================= */
+:host {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1050;
+    will-change: transform;
+}
+
 .custom-navbar {
-  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-  padding: 0.5rem 0;
-  transition: all 0.4s ease;
-  border-bottom: 3px solid #00d4ff;
-  margin: 0 !important;
-  z-index: 1030 !important;
-  will-change: transform;
-}}
-
-.custom-navbar:hover {
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: var(--background-light);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 0.75rem 0;
+    border-bottom: 2px solid var(--border-color);
+    transition: all 0.3s ease;
 }
 
+/* Espaciador para evitar que el contenido se solape */
 .nav-spacer {
-  height: 75px; /* Altura del navbar para que no tape el contenido */
+    height: 75px; /* Ajustar según la altura final del navbar */
 }
 
-/* Branding */
+/* =======================================================
+   BRANDING DEL NAVBAR
+   ======================================================= */
+
 .brand-icon {
-  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
-  width: 45px;
-  height: 45px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 12px;
-  color: #ffffff;
-  font-size: 1.4rem;
-  font-weight: 700;
-  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.3);
+    background: var(--primary-accent);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(22, 160, 133, 0.3);
 }
 
 .brand-text {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 4px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
 }
 
 .brand-prefix {
-  font-size: 0.8rem;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: #00d4ff;
-  font-weight: 700;
-  line-height: 1;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--primary-accent);
+    font-weight: 700;
 }
 
 .brand-main {
-  font-size: 1rem;
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: 0.3px;
-  line-height: 1;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.3px;
 }
 
-.fw-extrabold { font-weight: 800; }
+/* =======================================================
+   BOTONES DE NAVEGACIÓN
+   ======================================================= */
 
-/* Items de Navegación Desktop */
 .nav-btn-rounded {
-  color: #ffffff !important;
-  text-decoration: none;
-  padding: 0.6rem 1.5rem;
-  border-radius: 25px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  background: transparent;
+    color: var(--text-secondary) !important;
+    text-decoration: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    background: transparent;
 }
 
 .nav-btn-rounded:hover {
-  background: rgba(0, 212, 255, 0.2);
-  color: #00d4ff !important;
-  border-color: #00d4ff;
-  transform: translateY(-2px);
+    color: var(--primary-accent-hover) !important;
+    background: rgba(22, 160, 133, 0.1);
+    border-color: rgba(22, 160, 133, 0.3);
+    transform: translateY(-2px);
 }
 
 .nav-btn-rounded.active {
-  background: rgba(0, 212, 255, 0.3);
-  color: #00d4ff !important;
-  border-color: #00d4ff;
-  font-weight: 600;
-  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.2);
+    color: var(--primary-accent) !important;
+    background: rgba(22, 160, 133, 0.15);
+    border-color: var(--primary-accent);
+    font-weight: 700;
 }
 
-/* Botón Especial de Reporte */
+/* =======================================================
+   BOTÓN ESPECIAL DE REPORTE
+   ======================================================= */
+
 .nav-btn-reporte {
-  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
-  color: #1e3c72 !important;
-  padding: 0.6rem 1.5rem;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  border: none;
+    background: var(--primary-accent);
+    color: #ffffff !important;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(22, 160, 133, 0.25);
+    transition: all 0.3s ease;
+    border: none;
 }
 
 .nav-btn-reporte:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.5);
-  background: linear-gradient(135deg, #00e5ff 0%, #00b3e5 100%);
-  color: #1e3c72 !important;
+    background: var(--primary-accent-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(22, 160, 133, 0.35);
 }
 
-.nav-btn-reporte:active {
-  transform: translateY(-1px);
-}
+/* =======================================================
+   DISEÑO RESPONSIVE
+   ======================================================= */
 
-/* Responsive */
 @media (max-width: 991px) {
-  .navbar-collapse {
-    background: #0f172a;
-    margin-top: 15px;
-    padding: 20px;
-    border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  
-  .nav-item-modern {
-    margin: 10px 0;
-    padding: 12px;
-  }
-  
-  .nav-btn-reporte {
-    margin-top: 15px;
-    display: block;
-    text-align: center;
-  }
+    .navbar-collapse {
+        background: var(--background-dark);
+        margin-top: 15px;
+        padding: 20px;
+        border-radius: 20px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .nav-item-modern {
+        margin: 10px 0;
+    }
+    
+    .nav-btn-rounded {
+        padding: 12px;
+        justify-content: center;
+    }
+
+    .nav-btn-reporte {
+        margin-top: 15px;
+        display: block;
+        text-align: center;
+        justify-content: center;
+    }
 }
